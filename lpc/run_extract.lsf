@@ -1,0 +1,8 @@
+#!/bin/bash
+#BSUB -J extract[1-13]
+#BSUB -q long_normal
+#BSUB -o logs/extract_%I.out
+cd ~/biol3999
+D=$(sed -n "${LSB_JOBINDEX}p" regions.txt | cut -d' ' -f1)
+R=$(sed -n "${LSB_JOBINDEX}p" regions.txt | cut -d' ' -f2)
+bash extract_region.sh $D $R

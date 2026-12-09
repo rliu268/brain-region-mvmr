@@ -1,0 +1,8 @@
+#!/bin/bash
+#BSUB -J coloc[1-13]
+#BSUB -q long_normal
+#BSUB -o logs/coloc_%I.out
+cd ~/biol3999
+module load R/4.5
+R=$(sed -n "${LSB_JOBINDEX}p" regions.txt | cut -d' ' -f2)
+Rscript coloc_region.R $R

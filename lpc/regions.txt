@@ -1,0 +1,13 @@
+QTD000146 amygdala
+QTD000151 anterior_cingulate
+QTD000156 caudate
+QTD000161 cerebellar_hemisphere
+QTD000166 cerebellum
+QTD000171 cortex
+QTD000176 frontal_cortex_BA9
+QTD000181 hippocampus
+QTD000186 hypothalamus
+QTD000191 nucleus_accumbens
+QTD000196 putamen
+QTD000201 spinal_cord
+QTD000206 substantia_nigra

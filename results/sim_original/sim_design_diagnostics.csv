@@ -1,0 +1,10 @@
+"scenario","rule","n_snps","mean_abs_cor","max_vif","median_vif"
+"Low eQTL sharing","hard_norm",80,0.08,1.25,1.09
+"Low eQTL sharing","hard_raw",80,0.23,1.91,1.49
+"Low eQTL sharing","soft",98,0.3,1.89,1.56
+"Moderate eQTL sharing","hard_norm",76,0.08,1.27,1.09
+"Moderate eQTL sharing","hard_raw",76,0.26,2.13,1.61
+"Moderate eQTL sharing","soft",96,0.28,1.91,1.5
+"High eQTL sharing","hard_norm",72,0.08,1.29,1.09
+"High eQTL sharing","hard_raw",72,0.32,2.57,1.82
+"High eQTL sharing","soft",93,0.26,2.03,1.41

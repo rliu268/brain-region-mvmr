@@ -1,0 +1,16 @@
+"scenario","method","n_estimable","mean_est_causal","mean_truth_causal","coverage_causal","coverage_null","power_causal","typeI_null","power_causal_bonf","typeI_null_bonf","top_region_correct"
+"Low eQTL sharing","IVW_hard_raw",1,-0.082,-0.5,0.439,0.956,0.054,0.044,0.008,0.003,0.185
+"Low eQTL sharing","IVW_hard_norm",1,-0.201,-0.5,0.886,0.952,0.074,0.048,0.011,0.004,0.224
+"Low eQTL sharing","IVW_soft",1,-0.451,-0.5,0.958,0.954,0.109,0.046,0.013,0.003,0.284
+"Low eQTL sharing","DesparsifiedLASSO_soft",1,-0.464,-0.5,0.958,0.952,0.118,0.048,0.016,0.003,0.298
+"Low eQTL sharing","IVW_soft_grouped",1,-0.166,-0.17,0.95,0.953,0.082,0.048,0.023,0.009,NA
+"Moderate eQTL sharing","IVW_hard_raw",1,-0.091,-0.5,0.458,0.956,0.068,0.044,0.009,0.003,0.21
+"Moderate eQTL sharing","IVW_hard_norm",1,-0.247,-0.5,0.904,0.956,0.09,0.044,0.013,0.003,0.247
+"Moderate eQTL sharing","IVW_soft",1,-0.52,-0.5,0.959,0.958,0.136,0.042,0.022,0.002,0.346
+"Moderate eQTL sharing","DesparsifiedLASSO_soft",1,-0.529,-0.5,0.959,0.958,0.144,0.042,0.026,0.003,0.362
+"Moderate eQTL sharing","IVW_soft_grouped",1,-0.171,-0.179,0.963,0.954,0.086,0.047,0.02,0.008,NA
+"High eQTL sharing","IVW_hard_raw",1,-0.088,-0.5,0.498,0.955,0.065,0.045,0.006,0.003,0.195
+"High eQTL sharing","IVW_hard_norm",1,-0.279,-0.5,0.92,0.952,0.103,0.048,0.015,0.004,0.249
+"High eQTL sharing","IVW_soft",1,-0.543,-0.5,0.956,0.953,0.15,0.047,0.025,0.003,0.324
+"High eQTL sharing","DesparsifiedLASSO_soft",1,-0.549,-0.5,0.955,0.952,0.158,0.048,0.025,0.004,0.341
+"High eQTL sharing","IVW_soft_grouped",1,-0.179,-0.188,0.96,0.956,0.104,0.041,0.025,0.007,NA
